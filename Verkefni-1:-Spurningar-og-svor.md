@@ -55,4 +55,4 @@ Aðal gallinn sem fylgir 2FA er að það er þungt kerfi og er talsvert hægara
 IPv6 er nýjasta útgáfan af Internet Protocol(IP) og er notað í svipuðum tilgang og IPv4, til að breyða út ip tölum til notenda sem tengjast ákveðnum networkum og var gert til að koma í veg fyrir þann veikleika sem IPv4 hefur, það er, að að einhverjum punkti verður ekki hægt að búa til nýjar IP tölur, og er IPv6 ætlað til að vera nýtt í staðinn fyrir IPv4
 
 10)
-Lenti í smá veseni með SSH key og var hakkað inn í server minn, þarf að byrja aftur :( Reyni að hafa það til aftur þegar ég get
+http://138.68.175.1/
