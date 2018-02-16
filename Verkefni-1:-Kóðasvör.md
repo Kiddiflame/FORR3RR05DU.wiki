@@ -1,3 +1,16 @@
+1.8)
+`def square(num, powerOF):`
+	`if powerOF == 1 or num == 1:`
+		`return num`
+	`else:`
+		`return num * square(num, powerOF-1)`
+
+`def log (a,b):`
+	`if n <= b:`
+		`return 1`
+	`else:`
+	`return log(b, n/b) + 1`
+
 1.9)
 `def hanoi(n, source, helper, target):`
     `if n > 0:`
