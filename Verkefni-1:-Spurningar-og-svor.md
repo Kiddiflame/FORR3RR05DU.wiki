@@ -30,3 +30,38 @@ a) Alan Turing var breskur Stærðfræðingur sem fann up hugmyndina fyrir "Turi
 b) Vélrænt nám er einfaldlega sagt ferlið sem ákveðin forrit fara í gegnum þar sem þau taka við input frá notendum og læra ákveðna hluti útfrá því svo forritið getur breytt hvernig það virkar og hvernig það ákveður hvað á að gefa notenda. 	
 
 c) Hermun er það sem er kallað að eftirherma reglur heimsins eins og við þekkjum hann til að kanna ákveðnum niðurstöðum í vefrænu umhverfi
+
+1.8) 
+
+1. Taka inn tölu
+2. Reikna hversu löng talan er
+3. Reikna X0 þar sem X0 = lengdTölu * 10^2
+4. Reikna Xn þar til Xn = Xn-1 með jöfnunni    Xn = 1/2 * (Xn-1 + S/Xn-1)
+
+
+1.9)
+Pseudocode
+1. Færa disk a-1 frá A til B
+2. Færa disk a-2 frá A til C
+3. Færa disk a-1 frá B til C
+4. Endurtaka
+
+Code
+A = []
+B = []
+C = []
+numberOfDisks = 64
+
+for x in range(numberOfDisks, 0, -1):
+    A.append(x)
+
+def move(a, start, mid, end):
+  if a > 0:
+      move(a -1, start, end, mid)
+      mid.append(start.pop())
+
+      print("A = ", A, "\nB = ", B, "\nC = ", C, "\n------------------------------------------------------------------")
+
+      move(a-1, end, mid, start)
+
+move(numberOfDisks, A, B, C)
