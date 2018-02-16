@@ -12,3 +12,22 @@ Shortest path: Start with the point that's in a corner, measure the 3 nearest po
 
 1.5)
 Ályktunin sem ég dró af þessu er að, einfaldlega sagt, er ekki hægt að lækka stærðina á bitmaskinu án þess að minnka gæðin á myndinni. Er hægt að lækka bitmaskið svo það lýti ágætlega út, en það er mjög erfitt að vinna með það svo að þú fórnar engum litagæðum þar af leiðandi. Það sem maður þarf svolítið að meta sjálfur er, hvaða litum er hægt að fórna svo myndin lítur samt vel út og er ekki of stór út frá því
+
+1.6) 
+	Sauðakóði: 
+	    1. Kanna hversu mörg horn eru
+	    2. 180 * (fjölda horna-2)
+	    3. deila útkomuna með fjölda horna
+	    4. Gráður fyrir öll horn kominn og geymd
+	    5. teikna línu milli tveggja horna
+	    6. snúa (180-gráður stærð horna) til hægri 
+	    7. endurtaka 5 og 6 með fjölda horna. 
+
+	Kóðalausn: 
+	    def draw(angles)
+	    	gradur = 180 * (angles -2)
+	  	e = degrees/angels
+		for x in range(angles)
+		    fd 100
+		    rt (180 - e)
+		
