@@ -14,14 +14,7 @@ Shortest path: Start with the point that's in a corner, measure the 3 nearest po
 Ályktunin sem ég dró af þessu er að, einfaldlega sagt, er ekki hægt að lækka stærðina á bitmaskinu án þess að minnka gæðin á myndinni. Er hægt að lækka bitmaskið svo það lýti ágætlega út, en það er mjög erfitt að vinna með það svo að þú fórnar engum litagæðum þar af leiðandi. Það sem maður þarf svolítið að meta sjálfur er, hvaða litum er hægt að fórna svo myndin lítur samt vel út og er ekki of stór út frá því
 
 1.6) 
-	Sauðakóði: 
-	    1. Kanna hversu mörg horn eru
-	    2. 180 * (fjölda horna-2)
-	    3. deila útkomuna með fjölda horna
-	    4. Gráður fyrir öll horn kominn og geymd
-	    5. teikna línu milli tveggja horna
-	    6. snúa (180-gráður stærð horna) til hægri 
-	    7. endurtaka 5 og 6 með fjölda horna. 
+	Sauðakóði: Kanna hversu mörg horn eru, margfalda 180 * (fjölda horna-2), deila útkomuna með fjölda horna, Gráður fyrir öll horn kominn og geymd, teikna línu milli tveggja horna, snúa (180-gráður stærð horna) til hægri, endurtaka 5 og 6 með fjölda horna. 
 
 	Kóðalausn: 
 	    def draw(angles)
@@ -31,3 +24,9 @@ Shortest path: Start with the point that's in a corner, measure the 3 nearest po
 		    fd 100
 		    rt (180 - e)
 		
+1.7) 
+a) Alan Turing var breskur Stærðfræðingur sem fann up hugmyndina fyrir "Turing vél"ina, sem er ímynduð vél sem reiknar út algorythma út frá löngum strengjum af 0 og 1. Byrjar maður alltaf með eitt par af 0 og 1 og samhvæmt áhveðnum reglum er strengurinn breyttur og lengdur eftir þörfum
+
+b) Vélrænt nám er einfaldlega sagt ferlið sem ákveðin forrit fara í gegnum þar sem þau taka við input frá notendum og læra ákveðna hluti útfrá því svo forritið getur breytt hvernig það virkar og hvernig það ákveður hvað á að gefa notenda. 	
+
+c) Hermun er það sem er kallað að eftirherma reglur heimsins eins og við þekkjum hann til að kanna ákveðnum niðurstöðum í vefrænu umhverfi
