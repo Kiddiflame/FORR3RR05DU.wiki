@@ -45,23 +45,3 @@ Pseudocode
 2. Færa disk a-2 frá A til C
 3. Færa disk a-1 frá B til C
 4. Endurtaka
-
-Code
-A = []
-B = []
-C = []
-numberOfDisks = 64
-
-for x in range(numberOfDisks, 0, -1):
-    A.append(x)
-
-def move(a, start, mid, end):
-  if a > 0:
-      move(a -1, start, end, mid)
-      mid.append(start.pop())
-
-      print("A = ", A, "\nB = ", B, "\nC = ", C, "\n------------------------------------------------------------------")
-
-      move(a-1, end, mid, start)
-
-move(numberOfDisks, A, B, C)
