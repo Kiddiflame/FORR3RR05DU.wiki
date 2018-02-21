@@ -5,7 +5,13 @@ Fibonacci numbers: start with a pair of 1's, combine last two numbers to make a 
 1.2) 
 Shortest path: Start with the point that's in a corner, measure the 3 nearest points, and move for the one with the shortest distance to it, measure again, repeat until finished
 
-1.3)
+1.3) 
+a) Stable mynstur eru þau mynstur sem breytast ekki þar sem er ekki pláss til að breytast, t.d, 4x4 kassi getur ekki drepið neina kassa og því er ekki pláss að bæta við mynstrið
+
+b) T.d má nefna 3x1 eða 1x3 turn, hann skiptir á milli að vera 1x3 og 3x1, liggjandi eða standandi. Kassinn í miðjunni breytist aldrei vegna þess að hann er alltaf með 2 kassa lifandi við
+hliðiná sér og kassarnir sem eru á hliðinum eru alltaf í sífellum ferli að deyja og að lifna við, svo það kemur alltaf að því að sama mynstur verður til.
+
+c) Flyers eru einfaldlega form sem endurtaka sig og hreyfast eftir ákveðin feril, og má nefna glider sem eitt frægasta tilvik af svona mynstri
 
 1.4) a) Sambandið á milli Decision Tree og log2 er fremur einfalt í eðli sínu, með log2 aðferðinni er hægt að reikna út hversu mörgu sinnum þú þarft að gera eitthvað á decision tree til að komast að réttri niðurstöðu samhvæmt vilja notanda
      b) Morse kóði er samsettur úr tveimur einföldum hlutum, dot og dash og decision tree myndast þar sem þessir tveir hlutir eru notaðir í mismundandi samsettum aðferðum að tákna ákveðin letur. Maður getur t.d farið niður eina grein til að segja a, og svo haldið áfram nokkur þrep til að segja allt annan staf, það fer allt eftir hvernig þú setur saman morse kóðan
