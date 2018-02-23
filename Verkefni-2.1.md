@@ -10,11 +10,7 @@ Verkefni 2.2
 
 a)
 
-`Verkefni 2.2
-
-a)
-
-public class QuickFind
+`public class QuickFind
 {
   private int[] id;
   
