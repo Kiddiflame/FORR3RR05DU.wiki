@@ -1,1 +1,1 @@
-welcome
+3) P = NP og P ≠ NP eru ákveðnar tegundir af algorithma tengd vandamálum, þar sem P = NP eru vandamál sem eru fljótleg í keyrslu þegar við látum tölvur reikna þær út en P ≠ NP eru vandamál sem eru hæg en eru gjarnan útskýranleg þegar svarið er gefið nú þegar. P stendur fyrir "polynomial" og NP stendur fyrir "Numeric Polynomial". Dæmi um NP vandamál gæti verið t.d krossgáta
