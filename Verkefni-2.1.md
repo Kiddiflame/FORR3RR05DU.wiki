@@ -9,166 +9,69 @@ russian er hraðvirkari því hann lætur tölvuna reikna mun minna með að dei
 Verkefni 2.2
 
 a)
+`class Quick_Find:
+    arr = []
+    def init(self,numb):
+        SharedInit(self,numb);
 
-`public class QuickFind
-{
-  private int[] id;
-  
-  public QuickFind(int N)
-  {
-  id = new int[N];
-    for (int i = 0; i < N; i++)
-    {
-    id[i] = i;
-    }
-  }
-  
-  public bool connected(int p, int q)
-  {
-    return id[p] == id[q];
-  }
-  
-  public void union(int p, int q)
-  {
-    int pid = id[p];
-    int qid = id[q];
-    for(int i = 0; i < id.length; i++)
-    {
-      if(id[i] == pid)
-      {
-       id[i] = qid;
-      }
-    }
-  }
-}
+    def Unite(a, b, self):
+        for i in range(len(self.arr)):
+            if(self.arr[i]==self.arr[a]):
+                self.arr[i] = self.arr[b]
 
-public class QuickUnion
-{
-  private int[] id;
-  
-  public QuickUnion(int N)
-  {
-    id = new int[N];
-    for(int i = 0; i < N; i++)
-    {
-      id[i] = i;
-    }
-    
-    private int root(int i)
-    {
-      while(i != id[i])
-      {
-        i = id[i];
-        return i
-      }
-    }
-    
-    public bool connected(int p, int q)
-    {
-      return root(p) == root(q);
-    }
-    
-    public void union(int p, int q)
-    {
-      int i = root(p);
-      int j = root(q);
-      id[i] = j;
-    }
-  }
-}
+class Quick_Union:
+    arr = []
+    def init(self,numb):
+        SharedInit(self,numb);
 
+    def Unite(a, b, self):
+        self.arr[self.findRoot(self,a)] = self.findRoot(self,b)
 
-public class QuickUnionImproved
-{
-  private int[] id;
-  
-  public QuickUnionImproved(int N)
-  {
-    id = new int[N];
-    for(int i = 0; i < N; i++)
-    {
-      id[i] = i;
-    }
-    
-    private int root(int i)
-    {
-      while(i != id[i])
-      {
-        id[i] = id[id[i]];
-        i = id[i];
-      }
-      return i
-    }
-    
-    public bool connected(int p, int q)
-    {
-      return root(p) == root(q);
-    }
-    
-    public void union(int p, int q)
-    {
-      int i = root(p);
-      int j = root(q);
-      if (i == j)
-      {
-        return;
-      }
-      if (sz[i] < sz[j]) 
-      {
-      id[i] = j; sz[j] += sz[i];
-      }
-      else
-      {
-      id[j] = i; sz[i] += sz[j]; 
-      }
-    }
-  }
-}
+    def findRoot(self, a):
+        if(a==self.arr[a]):
+            return a
+        else:
+            return self.findRoot(self,self.arr[a])
 
-public class WeightedQU 
-{
-    private int[] id;
-    private int[] iz;
+class Weighted_Quick_Find:
+    arr = []
+    def init(self,numb):
+        SharedInit(self,numb);
 
-    public WeightedQU(int N)
-    {
-        id = new int[N];
-        iz = new int[N];
-        for(int i = 0; i < id.length; i++)
-        {
-            iz[i] = i;
-            id[i] = i;
-        }
-    }
+    def Unite(a, b, self):
+        A=self.findRoot(self,a)
+        B=self.findRoot(self,b)
+        if(A[1]>B[1]):
+            self.arr[B[0]]=A[0]
+        else:
+            self.arr[A[0]] = B[0]
 
-    public int root(int i)
-    {
-        while(i != id[i])
-        {
-            id[i] = id[id[i]];   // this line represents "path compression"
-            i = id[i];
-        }
-        return i;
-    }
+    def findRoot(self, a, depth = 0):
+        if(a==self.arr[a]):
+            return [a, depth]
+        else:
+            return self.findRoot(self,self.arr[a], (depth+1))
+class Weighted_Quick_Find_With_Compression:
+    arr = []
+    def init(self,numb):
+        SharedInit(self,numb);
 
-    public bool connected(int p, int q)
-    {
-        return root(p) == root(q);
-    }
+    def Unite(a, b, self):
+        A=self.findRoot(self,a)
+        B=self.findRoot(self,b)
+        if(A[1]>B[1]):
+            self.arr[B[0]]=A[0]
+        else:
+            self.arr[A[0]] = B[0]
 
-    public void union(int p, int q)   // here iz[] is used to "weighting"
-    {
-        int i = root(p);
-        int j = root(q);
-        if(iz[i] < iz[j])
-        {
-            id[i] = j;
-            iz[j] += iz[i];
-        }
-        else
-        {
-            id[j] = i;
-            iz[i] += iz[j];
-        }
-    }
-}`
+    def findRoot(self, a, depth = 0):
+        if(a==self.arr[a]):
+            return [a, depth]
+        else:
+            Root=self.findRoot(self,self.arr[a], (depth+1))
+            self.arr[a]=Root[0]
+            return Root
+
+    def SharedInit(self,numb):
+        for i in range(numb):
+            self.arr[i] = i`
