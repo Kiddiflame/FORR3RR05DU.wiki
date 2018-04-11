@@ -1,0 +1,1 @@
+4) Tengdir listar eru skárri þegar þú vilt hafa geymslu með dynamic stærð, svo þú þarft ekki að skilgreina stærðina fyrir keyrslu eins og þú þarft að gera fyrir array. Gallar við Tengda lista hinsvegar er að er ekki hægt að benda á nein nodes nema fyrsta, og þarftu að fara í röð, frá fyrsta node-inu að því element sem þú vilt vinna með, sem gerir forritið sjálft hægar en array
